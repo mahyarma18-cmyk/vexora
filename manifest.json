@@ -1,0 +1,12 @@
+{
+  "name": "VEXORA Digital | راهکارهای دیجیتال",
+  "short_name": "VEXORA",
+  "description": "VEXORA Digital — از یک ایده تا یک محصول واقعی با VEXORA",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f9ff",
+  "theme_color": "#f5f9ff"
+}
